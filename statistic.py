@@ -200,7 +200,8 @@ def table_7():
         'Sprundel': ['OS1'],
         'Wu': ['IS1', 'IS2', 'IS3'],
         'SpecFuzz, SpecTaint': ['OS3'],
-        'KUBO': ['IS1', 'IS2', 'IS3']
+        'KUBO': ['IS1', 'IS2', 'IS3'],
+        'CISBFuzz': ['IS1']
     }
 
     mitigation_cisb_map = {
@@ -217,7 +218,8 @@ def table_7():
         'Sprundel': ['l-9', 'b-21'],
         'Wu': ['l-13', 'l-8', 'b-2', 'l-24', 'b-8', 'b-9', 'b-10', 'b-12', 'b-5', 'b-6', 'l-30', 'b-4', 'b-29'],
         'SpecFuzz, SpecTaint': ['l-25'],
-        'KUBO': ['l-13', 'l-8', 'l-24', 'b-9', 'b-10', 'b-11', 'b-4', 'l-56']
+        'KUBO': ['l-13', 'l-8', 'l-24', 'b-9', 'b-10', 'b-11', 'b-4', 'l-56'],
+        'CISBFuzz': ['l-13', 'l-8', 'l-24', 'b-8', 'b-9', 'b-5', 'l-41', 'l-16', 'b-1', 'b-2', 'b-3']
     }
 
     mitigation_cisb_comments = {
